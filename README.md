@@ -11,7 +11,7 @@
 
 ---
 
-# CodeX — AI-Native Engineering Environment
+# CodeX
 
 **Developed by [Suryanshu Nabheet](mailto:suryanshunab@gmail.com)**
 
