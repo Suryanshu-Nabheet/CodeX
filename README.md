@@ -1,12 +1,3 @@
-> [!WARNING]
-> **CodeX is deprecated and done — use [Quantum](https://github.com/Suryanshu-Nabheet/Quantum) instead.**
->
-> The CodeX repository is no longer actively maintained and is **read-only for all users**. No new features, fixes, or releases will be made here, and issues/pull requests will not be addressed. This README is kept only as a historical reference for what CodeX was.
->
-> For a better, actively developed dev environment, use [**Quantum**](https://github.com/Suryanshu-Nabheet/Quantum) — the successor to CodeX. Quantum is the solution going forward: it continues the CodeX idea with a more autonomous agent built in, an integrated browser with element-picker context, Plan Mode, and agent to-do tracking.
->
-> 👉 **Start here: [github.com/Suryanshu-Nabheet/Quantum](https://github.com/Suryanshu-Nabheet/Quantum)**
-
 <p align="center">
   <img src="assets/readme.png" width="100%" alt="CodeX — AI-Native Engineering Environment" />
 </p>
@@ -34,18 +25,8 @@ The ecosystem ships as **two integrated products**:
 | **CodexCLI** | Terminal coding agent that edits real files, runs real commands, and streams responses live — all from the shell. |
 
 ---
-
-## ➡️ Use Quantum instead of CodeX
-
-CodeX is done. Its successor — and the solution for anyone who would have used CodeX — is [**Quantum**](https://github.com/Suryanshu-Nabheet/Quantum), an AI-powered coding agent, code editor, and development environment built on a Visual Studio Code foundation.
-
-| CodeX (deprecated, read-only) | Quantum (successor — use this) |
-|---|---|
-| CodeX IDE — agent sidebar, inline diffs, autocomplete, MCP, SCM | Quantum Agent in a complete dev environment — editor, Git, debugger, integrated terminals, and Open VSX extensions |
-| CodexCLI — terminal coding agent | Quantum Agent runs tools and commands from the integrated terminal, with plan mode, a built-in to-do list, and web search |
-| Native AI orchestration experiment (first version) | The continued, actively developed version of that idea, with browser context: give the Agent a page or a picked UI element directly |
-
-**Migrating:** just open your workspace/project in [Quantum](https://github.com/Suryanshu-Nabheet/Quantum). Everything below describes the old CodeX only for reference/history.
+> [!NOTE]
+> CodeX is no longer actively maintained. For a more modern and actively developed coding environment, consider [**Quantum**](https://github.com/Suryanshu-Nabheet/Quantum), the successor to CodeX.
 
 
 ## Screenshots
@@ -314,9 +295,6 @@ codex/
 
 ## Build and Launch
 
-> [!NOTE]
-> Historical instructions for the deprecated CodeX, kept for reference only. For a supported, actively developed environment, build or download [**Quantum**](https://github.com/Suryanshu-Nabheet/Quantum) instead.
-
 ### CodeX IDE
 
 ```bash
@@ -414,7 +392,7 @@ CodeX is built on a **Zero-Trust AI Architecture**. The following guarantees are
 
 ## Contributing
 
-This repository is read-only and no longer accepts contributions — CodeX is no longer actively maintained. Please contribute to its successor instead: [**Quantum**](https://github.com/Suryanshu-Nabheet/Quantum) (see its [Contributing Guide](https://github.com/Suryanshu-Nabheet/Quantum/blob/main/CONTRIBUTING.md)).
+Contributions from the community are welcome. Please review the [Contributing Guide](CONTRIBUTING.md) for the project's code of conduct, branch conventions, and pull request process before opening a submission.
 
 ---
 
@@ -422,4 +400,4 @@ This repository is read-only and no longer accepts contributions — CodeX is no
 
 MIT — see [LICENSE.md](LICENSE.md).
 
-Originally developed by [Suryanshu Nabheet](mailto:suryanshunab@gmail.com). For the actively maintained successor, see [Quantum](https://github.com/Suryanshu-Nabheet/Quantum).
+Developed and maintained by [Suryanshu Nabheet](mailto:suryanshunab@gmail.com).
