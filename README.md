@@ -25,6 +25,9 @@ The ecosystem ships as **two integrated products**:
 | **CodexCLI** | Terminal coding agent that edits real files, runs real commands, and streams responses live — all from the shell. |
 
 ---
+> [!NOTE]
+> CodeX is no longer actively maintained. For a more modern and actively developed coding environment, consider [**Quantum**](https://github.com/Suryanshu-Nabheet/Quantum), the successor to CodeX.
+
 
 ## Screenshots
 
